@@ -1,7 +1,6 @@
 # midnightshift.sg
 
-Placeholder. The homepage reads "Something building…" and nothing else is
-published.
+Placeholder. The homepage reads "Coming soon" and nothing else is published.
 
 ```
 index.html                  Placeholder homepage (self-contained, inline CSS)
